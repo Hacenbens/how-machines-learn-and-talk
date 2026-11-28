@@ -1,0 +1,12 @@
+# local tooling (see CONTRIBUTING.md)
+build/.venv/
+build/node_modules/
+build/out/
+build/executed/
+build/qa/
+build/ref/
+build/.questions.json
+__pycache__/
+.ipynb_checkpoints/
+input.txt
+.DS_Store
